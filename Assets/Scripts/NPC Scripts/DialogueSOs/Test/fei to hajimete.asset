@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec1ddde81920f7488a84e99eedec2d2, type: 3}
+  m_Name: fei to hajimete
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: {fileID: 11400000, guid: fd489ee59d2902b48836da98ca46422b, type: 2}
+    text: "\u54E5\u54E5\u771F\u597D\uFF0C\u53EF\u4EE5\u53BBgithub\u4E0A\u7ED9\u6211\u4E00\u4E2Astart\u55B5\uFF1F"
+  options: []
+  offerQuestOnEnd: {fileID: 11400000, guid: aef3cbb0a611d104e94daa7fae9c868a, type: 2}
+  requiredCompletedQuests: []
+  turnInQuestOnEnd: {fileID: 0}
+  requiredNPCs: []
+  requiredLocations:
+  - {fileID: 11400000, guid: 86521efaf5bdf0c4fac221d24f7fd888, type: 2}
+  requiredItems: []
+  removeAfterPlay: 0
+  removeTheseOnPlay: []

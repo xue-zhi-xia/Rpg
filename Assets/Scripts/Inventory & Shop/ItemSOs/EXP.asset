@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 218dac8ad5dc6194c972d6de693fc68e, type: 3}
+  m_Name: EXP
+  m_EditorClassIdentifier: 
+  itemName: EXP
+  itemDescription: "\u8FD9\u4E2A\u597D\u50CF\u662F\u7ECF\u9A8C\uFF1F"
+  icon: {fileID: 21300000, guid: d20775fa70420524daf79fafa598ac32, type: 3}
+  isGold: 0
+  isEXP: 1
+  stackSize: 0
+  currentHealth: 0
+  maxHealth: 0
+  speed: 0
+  damage: 0
+  duration: 0

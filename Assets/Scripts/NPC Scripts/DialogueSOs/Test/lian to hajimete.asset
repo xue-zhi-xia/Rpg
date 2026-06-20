@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec1ddde81920f7488a84e99eedec2d2, type: 3}
+  m_Name: lian to hajimete
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: {fileID: 11400000, guid: d3b3ee15ba70a834bbcd0658ff0634c4, type: 2}
+    text: "\u662F\u54E5\u54E5\u5417\u55B5\uFF0C\u6211\u662F\u83B2\u54E6\u55B5\uFF0C\u54E5\u54E5\u4EE5\u540E\u53EF\u662F\u8981\u517B\u6211\u7684\u55B5"
+  - speaker: {fileID: 11400000, guid: 032f2c35adeea8f4daa2be0e10d8d875, type: 2}
+    text: "\u6211\u53EF\u517B\u4E0D\u8D77\u4F60\uFF0C\u4F46\u662F\u6211\u53EF\u4EE5\u53BB\u627E\u5983\u7231\u517B\u4F60\u55B5"
+  - speaker: {fileID: 11400000, guid: d3b3ee15ba70a834bbcd0658ff0634c4, type: 2}
+    text: "\u54E5\u54E5\u597D\u72E1\u733E\u55B5"
+  options: []
+  requiredNPCs: []

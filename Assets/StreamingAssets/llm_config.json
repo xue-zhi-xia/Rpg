@@ -1,0 +1,7 @@
+{
+  "api_key": "sk-eb7b2e3e2a9646799b56a0adc0f8f5a5",
+  "base_url": "https://api.deepseek.com/chat/completions",
+  "model": "deepseek-chat",
+  "max_input": 8000,
+  "temperature": 1.0
+}

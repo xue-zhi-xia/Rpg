@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5d060617b9a2ad4080c9eba9abfb193, type: 3}
+  m_Name: Quest_LikeTheVideo
+  m_EditorClassIdentifier: 
+  questName: Like The Video
+  questDescription: "\u652F\u6301\u672C\u5C0F\u6E38\u620F\uFF0C\u8C22\u8C22\u55B5"
+  questLevel: 99
+  objectives:
+  - description: "\u6536\u96C63\u4E2A\u8611\u83C7"
+    target: {fileID: 11400000, guid: 2dbc56f6d232be14996ba2fc114172a8, type: 2}
+    requiredAmount: 1
+  rewards:
+  - itemSO: {fileID: 11400000, guid: f18434bf14659bf438a4dbb254cff4ca, type: 2}
+    quantity: 30

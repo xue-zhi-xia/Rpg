@@ -1,0 +1,395 @@
+fileFormatVersion: 2
+guid: B3gZtSqrW3w913RKJKlm8VVDY4Ox7AyFrlQ0PwOW7EVQ0n9PZ7b4q3c=
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 14
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  webStreaming: 0
+  priorityLevel: 0
+  uploadedMode: 2
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    maxPlaceholderSize: 32
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    maxPlaceholderSize: 32
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    maxPlaceholderSize: 32
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    maxPlaceholderSize: 32
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WeixinMiniGame
+    maxTextureSize: 2048
+    maxPlaceholderSize: 32
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d6095dcb0f5c954d867f2350d0b739a
+      internalID: -266138585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2f3f54497c06e4bb55e345af943158
+      internalID: 41757577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_2
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a89265222466e084d8fe654f02e3b46f
+      internalID: -1569719607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: be55b1005a5042d4b964b5fb93040cbe
+      internalID: 808418236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_4
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1149b2711cdf747b3031607367755c
+      internalID: 1599187892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_5
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e99f0bd17862e0459c1b089bb1bec1f
+      internalID: -1808148362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_6
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      physicsShape:
+      - - {x: 0, y: -5.5}
+        - {x: 5.5, y: 0}
+        - {x: 0, y: 5.5}
+        - {x: -5.5, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b268f36ea70b5741ae199cf6f4a98db
+      internalID: -1087720411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speech_bubble_animation-11x11_7
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b079009bd559dd4b96e95bf2150de17
+      internalID: -1808551927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      speech_bubble_animation-11x11_0: -266138585
+      speech_bubble_animation-11x11_1: 41757577
+      speech_bubble_animation-11x11_2: -1569719607
+      speech_bubble_animation-11x11_3: 808418236
+      speech_bubble_animation-11x11_4: 1599187892
+      speech_bubble_animation-11x11_5: -1808148362
+      speech_bubble_animation-11x11_6: -1087720411
+      speech_bubble_animation-11x11_7: -1808551927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  doOverrideTextureManagerOperations: 0
+  platformOperationGroupSettings: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

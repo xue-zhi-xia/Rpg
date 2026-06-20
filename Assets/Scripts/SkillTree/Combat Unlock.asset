@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3f91a9a8f69f38459d306a0cf87e6d5, type: 3}
+  m_Name: Combat Unlock
+  m_EditorClassIdentifier: 
+  skillName: Sword Slash
+  maxLevel: 1
+  skillIcon: {fileID: 21300000, guid: 5dae26905e09f714a874f17f2f79d42c, type: 3}

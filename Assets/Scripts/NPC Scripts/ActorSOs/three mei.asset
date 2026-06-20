@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8998478f05b335842ae4c1d24a254dd0, type: 3}
+  m_Name: three mei
+  m_EditorClassIdentifier: 
+  actorName: "\u83B2\u55B5"
+  portrait: {fileID: -1272029819, guid: 45ac1e1b8fc8e7a4d9c26100a592b43c, type: 3}

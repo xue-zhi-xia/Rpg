@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8998478f05b335842ae4c1d24a254dd0, type: 3}
+  m_Name: gege
+  m_EditorClassIdentifier: 
+  actorName: "\u6697\u9ED1\u7F07\u5A1C"
+  portrait: {fileID: 2047766058, guid: 8476ff6fbb8cddf43acf1884a1b7ada2, type: 3}
